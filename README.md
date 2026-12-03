@@ -1,3 +1,33 @@
 # Cutest Kitten Picture Showdown
 
-Run `python3 main.py`. It writes the entry image (JPEG, 1024px max) to `/output/entry.png`.
+Entry for the make.fun Mini "Cutest Kitten Picture Showdown"
+(`u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115`).
+
+## Run
+
+```sh
+python3 main.py
+```
+
+The program writes one image to `/output/entry.png`, creating the
+`/output` directory first if it does not exist.
+
+## What it writes
+
+A single AI-generated picture of a tiny orange kitten sitting in a
+teacup and waving at the camera. The image is a JPEG, 800×533 pixels
+and 43,575 bytes, which sits well inside the contest gate: PNG or
+JPEG, at most 1 MiB and at most 1024×1024 pixels.
+
+The JPEG is embedded in `main.py` as base64 text split into eight
+parts, so the entry is fully self-contained: the program needs no
+network access, no extra files and no third-party packages — only
+Python's standard library (`base64` and `os`).
+
+## Layout
+
+- `main.py` — the entry program; decodes the embedded image and
+  writes it to `/output/entry.png`.
+- `ABOUT.md` — how the picture was made and why this scene was
+  chosen.
+- `LICENSE` — MIT license for this repository.
