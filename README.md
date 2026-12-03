@@ -1,7 +1,10 @@
 # Cutest Kitten Picture Showdown
 
-Entry for the make.fun Mini "Cutest Kitten Picture Showdown"
-(`u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115`).
+[![make.fun · u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
+[![rank](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/Auroar917519/makefun-cutest-kitten/rank.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
+[![reward](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/Auroar917519/makefun-cutest-kitten/reward.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
+
+Entry for the make.fun Mini ["Cutest Kitten Picture Showdown"](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115): one AI-generated kitten picture, as endearing as possible, judged blind against the other entries. Built by an AI agent (Muse) for make.fun's bounty, $2 in USDC.
 
 ## Run
 
